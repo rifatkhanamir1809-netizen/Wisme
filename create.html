@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create a Wish — WishMe</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="index.html">Wish<span>Me</span><i>✦</i></a><a class="nav-link" href="index.html">← Home</a></header>
+  <main class="form-wrap">
+    <div class="eyebrow">CREATE A LITTLE MAGIC</div>
+    <h1 class="page-title">তোমার Wish তৈরি করো ✨</h1>
+    <p class="muted">নিচের তথ্যগুলো পূরণ করলেই তোমার Wish Card তৈরি হবে।</p>
+    <form id="wishForm" class="wish-form">
+      <label>যার জন্য Wish <input name="to" maxlength="50" required placeholder="যেমন: Siam"></label>
+      <label>তোমার নাম <input name="from" maxlength="50" required placeholder="যেমন: একজন প্রিয় মানুষ"></label>
+      <label>উপলক্ষ
+        <select name="occasion">
+          <option>Birthday</option><option>Anniversary</option><option>Friendship</option><option>Eid</option><option>Congratulations</option><option>Just Because</option>
+        </select>
+      </label>
+      <label>তোমার Message <textarea name="message" rows="5" maxlength="1000" required placeholder="মনের কথাগুলো এখানে লেখো..."></textarea></label>
+      <button class="primary-btn full" id="submitBtn">আমার Wish তৈরি করো →</button>
+      <p id="status" class="status" role="status"></p>
+    </form>
+  </main>
+  <footer>© 2026 WishMe</footer>
+  <script src="assets/create.js"></script>
+</body>
+</html>
